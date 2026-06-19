@@ -1,0 +1,218 @@
+/* Configuracion general */
+
+* {
+
+    margin: 0;
+
+    padding: 0;
+
+    font-family: Arial, Helvetica, sans-serif;
+
+}
+
+
+
+body {
+
+    background-color: #edf2f4;
+
+}
+
+
+
+/* Contenedor principal */
+
+.contenedor {
+
+    width: 600px;
+
+    margin: 50px auto;
+
+    padding: 30px;
+
+    background-color: white;
+
+    text-align: center;
+
+    border-radius: 15px;
+
+    box-shadow: 0px 0px 15px gray;
+
+}
+
+
+
+/* Titulos */
+
+h1 {
+
+    color: #2C3E50;
+
+    margin-bottom: 20px;
+
+}
+
+
+
+/* Imagen pagina inicial */
+
+.imagen-inicio {
+
+    width: 350px;
+
+    margin: 20px;
+
+}
+
+
+
+/* Formularios */
+
+input {
+
+    width: 80%;
+
+    padding: 12px;
+
+    margin: 10px;
+
+
+    border-radius: 5px;
+
+
+    border: 1px solid gray;
+
+}
+
+
+
+/* Botones */
+
+button {
+
+    padding: 12px 30px;
+
+
+    margin: 10px;
+
+
+    background-color: #2980B9;
+
+
+    color: white;
+
+
+    border: none;
+
+
+    border-radius: 5px;
+
+
+    cursor: pointer;
+
+}
+
+
+
+button:hover {
+
+    background-color: #1A5276;
+
+}
+
+
+
+/* Links */
+
+a {
+
+    text-decoration: none;
+
+
+    color: #2980B9;
+
+
+    font-weight: bold;
+
+}
+
+
+
+/* Tabla de tareas */
+
+table {
+
+    width: 100%;
+
+
+    margin-top: 20px;
+
+
+    border-collapse: collapse;
+
+}
+
+
+
+th {
+
+    background-color: #2C3E50;
+
+
+    color: white;
+
+
+    padding: 10px;
+
+}
+
+
+
+td {
+
+    padding: 10px;
+
+
+    border-bottom: 1px solid #ccc;
+
+}
+
+
+
+/* Adaptacion para pantallas pequeñas */
+
+@media(max-width:700px) {
+
+
+    .contenedor {
+
+        width: 85%;
+
+    }
+
+
+    .imagen-inicio {
+
+        width: 250px;
+
+    }
+
+
+}
+/* Mensaje de error */
+
+.error{
+
+    background-color: #ffdddd;
+
+    color: #c0392b;
+
+    padding: 10px;
+
+    border-radius: 5px;
+
+    margin: 10px;
+
+    font-weight: bold;
+
+}

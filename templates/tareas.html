@@ -1,0 +1,133 @@
+<!DOCTYPE html>
+
+<html lang="es">
+
+
+<head>
+
+
+    <meta charset="UTF-8">
+
+
+    <title>Tareas</title>
+
+
+    <link rel="stylesheet" href="{{ url_for('static', filename='style.css') }}">
+
+
+</head>
+
+
+<body>
+
+
+    <div class="contenedor">
+
+
+        <h1>Lista de tareas</h1>
+
+
+
+        <form action="/agregar" method="POST">
+
+
+            <input type="text" name="tarea" placeholder="Nueva tarea">
+
+
+            <button>
+
+                Añadir Tarea
+
+            </button>
+
+
+        </form>
+
+
+
+        <table>
+
+
+            <tr>
+
+                <th>Tarea</th>
+
+                <th>Estado</th>
+
+                <th>Acciones</th>
+
+            </tr>
+
+
+
+
+            {% for tarea in tareas %}
+
+
+            <tr>
+
+
+                <td>
+
+                    {{ tarea.nombre }}
+
+                </td>
+
+
+
+                <td>
+
+                    {{ tarea.estado }}
+
+                </td>
+
+
+
+                <td>
+
+
+                    <a href="/editar/{{ loop.index0 }}">
+
+                        <button>
+
+                            Editar
+
+                        </button>
+
+                    </a>
+
+
+
+                    <a href="/eliminar/{{ loop.index0 }}">
+
+                        <button>
+
+                            Eliminar
+
+                        </button>
+
+                    </a>
+
+
+
+                </td>
+
+
+            </tr>
+
+
+            {% endfor %}
+
+
+
+        </table>
+
+
+
+    </div>
+
+
+</body>
+
+
+</html>
